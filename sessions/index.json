@@ -1,0 +1,98 @@
+{
+  "a2d125f8f0bd": {
+    "name": "auto-841b4d2b",
+    "created_at": "2026-06-30T03:10:05.492475+00:00",
+    "last_active_at": "2026-06-30T03:12:25.392257+00:00",
+    "turn_count": 2
+  },
+  "0ae20527d661": {
+    "name": "auto-d46c1545",
+    "created_at": "2026-06-30T03:20:11.545525+00:00",
+    "last_active_at": "2026-06-30T03:49:36.146357+00:00",
+    "turn_count": 10
+  },
+  "c6c813e0701d": {
+    "name": "zxy",
+    "created_at": "2026-06-30T03:22:06.169846+00:00",
+    "last_active_at": "2026-06-30T03:22:59.120453+00:00",
+    "turn_count": 1
+  },
+  "d629a85a01b5": {
+    "name": "test-max-turns",
+    "created_at": "2026-06-30T03:39:18.602008+00:00",
+    "last_active_at": "2026-06-30T03:39:18.602008+00:00",
+    "turn_count": 0
+  },
+  "10ac84ddc15b": {
+    "name": "test-max-turns",
+    "created_at": "2026-06-30T03:39:57.686231+00:00",
+    "last_active_at": "2026-06-30T03:39:57.686231+00:00",
+    "turn_count": 0
+  },
+  "a1b60f2b01eb": {
+    "name": "test-max-turns-roundtrip",
+    "created_at": "2026-06-30T03:40:30.979710+00:00",
+    "last_active_at": "2026-06-30T03:40:30.995358+00:00",
+    "turn_count": 3
+  },
+  "e603a959eb8e": {
+    "name": "auto-562ff0df",
+    "created_at": "2026-06-30T04:02:42.183891+00:00",
+    "last_active_at": "2026-06-30T04:23:26.464352+00:00",
+    "turn_count": 1
+  },
+  "746c35a00156": {
+    "name": "auto-f3ea8e6e",
+    "created_at": "2026-06-30T05:24:05.645704+00:00",
+    "last_active_at": "2026-06-30T05:26:39.473056+00:00",
+    "turn_count": 2
+  },
+  "0f79d68c7db4": {
+    "name": "auto-f591a3da",
+    "created_at": "2026-06-30T05:52:31.549820+00:00",
+    "last_active_at": "2026-06-30T05:53:20.232870+00:00",
+    "turn_count": 2
+  },
+  "52bf8b3997f4": {
+    "name": "auto-cb0807fb",
+    "created_at": "2026-06-30T06:06:09.603493+00:00",
+    "last_active_at": "2026-06-30T06:06:55.183701+00:00",
+    "turn_count": 2
+  },
+  "e7195dbc476e": {
+    "name": "auto-4515a484",
+    "created_at": "2026-06-30T06:45:03.852233+00:00",
+    "last_active_at": "2026-06-30T06:52:46.373317+00:00",
+    "turn_count": 1
+  },
+  "68ef8ba5b2c1": {
+    "name": "auto-5ef69c33",
+    "created_at": "2026-06-30T07:08:49.874656+00:00",
+    "last_active_at": "2026-06-30T07:09:04.835923+00:00",
+    "turn_count": 1
+  },
+  "fe7c81db5061": {
+    "name": "auto-a92f17f3",
+    "created_at": "2026-06-30T07:11:09.961797+00:00",
+    "last_active_at": "2026-06-30T07:11:42.048303+00:00",
+    "turn_count": 2
+  },
+  "e950426cd223": {
+    "name": "auto-f6ee58d8",
+    "created_at": "2026-06-30T07:22:00.438535+00:00",
+    "last_active_at": "2026-06-30T07:22:00.438535+00:00",
+    "turn_count": 0
+  },
+  "3b540aae1355": {
+    "name": "auto-e3f76bc8",
+    "created_at": "2026-06-30T08:45:50.216922+00:00",
+    "last_active_at": "2026-06-30T08:49:03.466703+00:00",
+    "turn_count": 1
+  },
+  "741a7183ff97": {
+    "name": "zxy",
+    "created_at": "2026-06-30T08:46:55.826460+00:00",
+    "last_active_at": "2026-06-30T08:48:17.316996+00:00",
+    "turn_count": 1
+  }
+}

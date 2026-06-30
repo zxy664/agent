@@ -1,0 +1,42 @@
+{
+  "session_id": "741a7183ff97",
+  "session_name": "",
+  "spans": [
+    {
+      "span_id": "tool-get_weather-ec9e4560",
+      "parent_span_id": "step-1",
+      "trace_id": "741a7183ff97-turn-1",
+      "tool_name": "get_weather",
+      "tool_input": {
+        "city": "Nanjing"
+      },
+      "tool_output": "Weather for Nanjing, Jiangsu, China:\n  Condition:   Overcast\n  Temperature: 27.3°C (feels like 31.1°C)\n  Humidity:    74%\n  Wind:        7.8 km/h ESE",
+      "status": "success",
+      "error_message": null,
+      "risk_level": "low",
+      "started_at": "2026-06-30T08:47:44.134368+00:00",
+      "duration_ms": 1855,
+      "turn": 1,
+      "model": "qwen3.7-plus",
+      "metadata": {}
+    },
+    {
+      "span_id": "tool-get_weather-f0a297bb",
+      "parent_span_id": "step-1",
+      "trace_id": "741a7183ff97-turn-1",
+      "tool_name": "get_weather",
+      "tool_input": {
+        "city": "Guangzhou"
+      },
+      "tool_output": "Weather for Guangzhou, Guangdong, China:\n  Condition:   Thunderstorm with slight hail\n  Temperature: 28.8°C (feels like 34.1°C)\n  Humidity:    82%\n  Wind:        11.8 km/h SSE",
+      "status": "success",
+      "error_message": null,
+      "risk_level": "low",
+      "started_at": "2026-06-30T08:47:45.991877+00:00",
+      "duration_ms": 1683,
+      "turn": 1,
+      "model": "qwen3.7-plus",
+      "metadata": {}
+    }
+  ]
+}
